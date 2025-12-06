@@ -1,0 +1,7 @@
+import random
+
+options = ["A", "B", "C", "D"]
+
+for i in range(10):
+    answer = random.choice(options)
+    print(f"Question {i+1}: Answer is {answer}")
